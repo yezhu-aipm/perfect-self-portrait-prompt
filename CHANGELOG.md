@@ -2,7 +2,7 @@
 
 每个版本都按 [11 模块骨架](docs/system-prompt-skeleton.md) 重新梳理过：内容忠实于原版，只做模块归位、去重和术语提炼；原版没有的模块直接删掉，缺口记在「已知缺口 / 已知问题」里。
 
-## [v3.4](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.4/system-prompt.md) — V3.4 修复 V3.3：模型只出干净绿幕人像，描边移出提示词
+## [v3.4](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/73f80aa3f451d156b7420bfb8c06ecd61145cfed/system-prompt.md) — V3.4 修复 V3.3：模型只出干净绿幕人像，描边移出提示词
 
 ### 修复 V3.3 的四个已知问题
 
@@ -25,7 +25,7 @@
 
 - 四色描边的实现（贴边、不断裂、半身收口等原 P0 要求）不在本仓库内，需在出图后的处理环节保证。
 
-## [v3.3](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.3/system-prompt.md) — V3.3 绿幕 + 人物外轮廓四色描边
+## [v3.3](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/e885e5883e24e86ca23e58f9cb859efa19ee61e6/system-prompt.md) — V3.3 绿幕 + 人物外轮廓四色描边
 
 ### 相对 V3.1 的改动
 
@@ -48,7 +48,7 @@
 3. **单次生成很难保证四张一致**：「除描边颜色外完全一致」接近像素级要求，更稳的做法是模型只出 1 张绿幕人像，描边四色交给后处理脚本；
 4. **绿幕与服装撞色**：没有禁止绿色系服装，人物穿绿色时抠图会被吃掉。
 
-## [v3.1](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.1/system-prompt.md) — V3.1 去油腻：正身正脸 + 胡须判断 + 穿搭色调
+## [v3.1](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/962c9fb7bd83621213edcc94c4dc284c804f8b57/system-prompt.md) — V3.1 去油腻：正身正脸 + 胡须判断 + 穿搭色调
 
 ### 相对 V3.0 的改动
 
@@ -70,7 +70,7 @@
 
 - 禁止项完全依赖负向提示词，正文里没有对应的正向描述。
 
-## [v3.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.0/system-prompt.md) — V3.0 回归主线：半身 + 随机池 + 灰底
+## [v3.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/3be91dc0a3d44dc0a1963315946fb58d5090d977/system-prompt.md) — V3.0 回归主线：半身 + 随机池 + 灰底
 
 ### 相对 V1.0 / V1.2 的改动
 
@@ -93,7 +93,7 @@
 - 浅灰背景与白发、浅色衣服的边缘区分度低，抠图容易吃边（V3.3 改为绿幕）；
 - 姿势池仍含侧身、回头类姿势。
 
-## [v1.2](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v1.2/system-prompt.md) — V1.2 分支实验：全身动态 + 融入已有背景
+## [v1.2](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/d75ec25f0a97493d3148f057981dc345351f5159/system-prompt.md) — V1.2 分支实验：全身动态 + 融入已有背景
 
 ### 内容
 
@@ -115,7 +115,7 @@
 - ⑪ 缺失：没有「不猜测身份信息」的隐私条款；
 - 姿势池里的侧身、回头类姿势，在 V3.1 被判定为容易显得油腻。
 
-## [v1.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v1.0/system-prompt.md) — V1.0 主线首版：半身写真 + 场景氛围
+## [v1.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/3b70266bef4dcd4235c8645700b4048c2a171420/system-prompt.md) — V1.0 主线首版：半身写真 + 场景氛围
 
 ### 内容
 

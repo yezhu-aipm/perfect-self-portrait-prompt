@@ -12,18 +12,18 @@
 2. 文末「附：负向提示词」如果模型有单独的负向提示词入口，就填到那里；
 3. 上传一张本人自拍即可，也可以附上对场景、穿搭、构图的文字要求。
 
-历史版本：在 GitHub 上切换到对应 tag，或看 [CHANGELOG](CHANGELOG.md)。
+历史版本：点下方「版本时间线」里的版本号，可查看每一版的完整提示词；改动说明见 [CHANGELOG](CHANGELOG.md)。
 
 ## 版本时间线
 
 | 版本 | 主题 | 一句话 |
 | --- | --- | --- |
-| [v1.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v1.0/system-prompt.md) | 主线首版：半身写真 + 场景氛围 | 确立「保留本人身份 + 明显变好看 + 真人摄影感」三条主线 |
-| [v1.2](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v1.2/system-prompt.md) | 分支实验：全身动态 + 融入已有背景 | 引入姿势池 / 表情池随机抽取、搞怪表情矫正 |
-| [v3.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.0/system-prompt.md) | 回归主线：半身 + 随机池 + 灰底 | 合并 V1.0 美化体系与 V1.2 随机机制，默认浅灰棚拍背景 |
-| [v3.1](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.1/system-prompt.md) | 去油腻：正身正脸 + 胡须判断 + 穿搭色调 | 针对油腻观感：默认正身正脸、清理胡茬、避开深色紧身 |
-| [v3.3](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.3/system-prompt.md) | 绿幕 + 人物外轮廓四色描边 | 背景改为 `#00B140` 绿幕，同一人像并行输出 4 张不同颜色描边 |
-| [v3.4](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/v3.4/system-prompt.md) | 修复 V3.3：模型只出干净绿幕人像，描边移出提示词 | 模型只出 1 张干净绿幕人像，4 色描边改为出图后单独处理 |
+| [v1.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/3b70266bef4dcd4235c8645700b4048c2a171420/system-prompt.md) | 主线首版：半身写真 + 场景氛围 | 确立「保留本人身份 + 明显变好看 + 真人摄影感」三条主线 |
+| [v1.2](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/d75ec25f0a97493d3148f057981dc345351f5159/system-prompt.md) | 分支实验：全身动态 + 融入已有背景 | 引入姿势池 / 表情池随机抽取、搞怪表情矫正 |
+| [v3.0](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/3be91dc0a3d44dc0a1963315946fb58d5090d977/system-prompt.md) | 回归主线：半身 + 随机池 + 灰底 | 合并 V1.0 美化体系与 V1.2 随机机制，默认浅灰棚拍背景 |
+| [v3.1](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/962c9fb7bd83621213edcc94c4dc284c804f8b57/system-prompt.md) | 去油腻：正身正脸 + 胡须判断 + 穿搭色调 | 针对油腻观感：默认正身正脸、清理胡茬、避开深色紧身 |
+| [v3.3](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/e885e5883e24e86ca23e58f9cb859efa19ee61e6/system-prompt.md) | 绿幕 + 人物外轮廓四色描边 | 背景改为 `#00B140` 绿幕，同一人像并行输出 4 张不同颜色描边 |
+| [v3.4](https://github.com/yezhu-aipm/perfect-self-portrait-prompt/blob/73f80aa3f451d156b7420bfb8c06ecd61145cfed/system-prompt.md) | 修复 V3.3：模型只出干净绿幕人像，描边移出提示词 | 模型只出 1 张干净绿幕人像，4 色描边改为出图后单独处理 |
 
 ## 骨架覆盖矩阵
 
